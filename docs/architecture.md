@@ -43,8 +43,8 @@ The enterprise design adds proposed Conditional Access controls for MFA, adminis
        Registered on iPhone
 
 
-       Proposed Enterprise Controls
-       (Not enforced in this Free tenant)
+       PROPOSED ENTERPRISE CONTROLS
+           (Not enforced in this Free tenant)
 
              +--------------------------+
              | Conditional Access       |
@@ -61,8 +61,11 @@ The enterprise design adds proposed Conditional Access controls for MFA, adminis
    Require MFA for
    Administrative Roles
 
-       Emergency Access Account Design
-       and Exclusion Recommendations
+       SEPARATE SECURITY DESIGN
+
+       Emergency Access Accounts Break-Glass
+       Exclusion and Recovery Recommendations
+```
 ## 4. Implemented Components
 
 | Component | Purpose | Lab Status |
